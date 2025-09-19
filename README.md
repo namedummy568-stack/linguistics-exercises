@@ -1,0 +1,1 @@
+This repository contains exercises and resources for linguistics, with a special focus on verb conjugation. It aims to provide a structured approach to learning and practicing various aspects of verb forms and their usage.
